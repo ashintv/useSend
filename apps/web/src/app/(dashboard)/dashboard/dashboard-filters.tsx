@@ -29,12 +29,12 @@ export default function DashboardFilters({
   };
 
   return (
-    <div className="flex gap-3">
+    <div className="flex flex-col sm-flex-row gap-2 sm:gap-3">
       <Select
         value={domain ?? "All Domains"}
         onValueChange={(val) => handleDomain(val)}
       >
-        <SelectTrigger className="w-[180px]">
+        <SelectTrigger className="w-full sm:w-[180px]">
           {domain
             ? domainsQuery?.find((d) => d.id === Number(domain))?.name
             : "All Domains"}
